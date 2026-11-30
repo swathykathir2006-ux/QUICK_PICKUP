@@ -1,0 +1,95 @@
+export const demoPickupCoordinates = { lat: 12.9784, lng: 77.6408 };
+
+export const restaurants = [
+  {
+    id: "royal-biryani",
+    name: "Royal Biryani Darbar",
+    cuisine: "Biryani · North Indian",
+    coordinates: { lat: 12.9812, lng: 77.6430 },
+    prepTime: "10–12 min",
+    rating: "4.8",
+    reviews: "2.3k",
+    offer: "Flat 20% OFF on pre-order",
+    badge: "Bestseller: Dum Biryani",
+    image:
+      "https://images.unsplash.com/photo-1559339352-11d035aa65de?auto=format&fit=crop&w=1200&q=85",
+  },
+  {
+    id: "sri-krishna",
+    name: "Sri Krishna Sagar Tiffins",
+    cuisine: "South Indian · Quick Bites",
+    coordinates: { lat: 12.9771, lng: 77.6425 },
+    prepTime: "6–8 min",
+    rating: "4.9",
+    reviews: "1.8k",
+    offer: "Ghee Roast & Filter Coffee",
+    badge: "Super Fast Counter",
+    image:
+      "https://images.unsplash.com/photo-1552566626-52f8b828add9?auto=format&fit=crop&w=1200&q=85",
+  },
+  {
+    id: "juice-box",
+    name: "Juice Box & Healthy Cafe",
+    cuisine: "Fresh Juices · Salads",
+    coordinates: { lat: 12.9824, lng: 77.6436 },
+    prepTime: "7–11 min",
+    rating: "4.7",
+    reviews: "850",
+    offer: "Avocado Toast & Berry Shake",
+    badge: "100% Organic & Cold-Pressed",
+    image:
+      "https://images.unsplash.com/photo-1554118811-1e0d58224f24?auto=format&fit=crop&w=1200&q=85",
+  },
+  {
+    id: "chai-junction",
+    name: "Chai & Samosa Junction",
+    cuisine: "Snacks · Tea & Coffee",
+    coordinates: { lat: 12.9790, lng: 77.6392 },
+    prepTime: "4–6 min",
+    rating: "4.6",
+    reviews: "980",
+    offer: "Ginger Masala Chai + 2 Samosas",
+    badge: "Fresh Brew Ready",
+    image:
+      "https://images.unsplash.com/photo-1521017432531-fbd92d768814?auto=format&fit=crop&w=1200&q=85",
+  },
+  {
+    id: "green-bowl-kitchen",
+    name: "Green Bowl Kitchen",
+    cuisine: "Healthy · Salads · Bowls",
+    coordinates: { lat: 12.9930, lng: 77.6500 },
+    prepTime: "12–16 min",
+    rating: "4.7",
+    reviews: "320",
+    offer: "Fresh bowls, made to order",
+    badge: "Seasonal ingredients",
+    image:
+      "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=1200&q=85",
+  },
+  {
+    id: "little-oven",
+    name: "The Little Oven",
+    cuisine: "Italian · Pizza · Pasta",
+    coordinates: { lat: 12.9890, lng: 77.6850 },
+    prepTime: "18–24 min",
+    rating: "4.6",
+    reviews: "540",
+    offer: "Wood-fired, made fresh",
+    badge: "Hand-stretched dough",
+    image:
+      "https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&w=1200&q=85",
+  },
+  {
+    id: "coastal-table",
+    name: "Coastal Table",
+    cuisine: "Coastal · South Indian",
+    coordinates: { lat: 13.0200, lng: 77.6900 },
+    prepTime: "20–26 min",
+    rating: "4.8",
+    reviews: "410",
+    offer: "Coastal comfort, packed warm",
+    badge: "House-style favourites",
+    image:
+      "https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=1200&q=85",
+  },
+];
